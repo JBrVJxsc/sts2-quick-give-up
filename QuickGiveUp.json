@@ -1,0 +1,12 @@
+{
+  "id": "QuickGiveUp",
+  "name": "Quick Give Up",
+  "author": "laonawuli",
+  "description": "Adds a Quick Give Up button to the pause menu that ends the run after one confirmation and returns straight to the main menu, without the death screen and without recording the run.",
+  "version": "v1.0.0",
+  "min_game_version": "0.113.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
